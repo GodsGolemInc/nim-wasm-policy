@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.0.1"
+version       = "0.0.2"
 author        = "jasagiri"
 description   = "WASM policy and UDF sandbox execution"
 license       = "MIT"
@@ -14,4 +14,5 @@ requires "nimml_core >= 0.0.4"
 # Tasks
 task test, "Run tests":
   exec "nim c -r --path:../nim-ml-core/src tests/test_runtime.nim"
+  exec "nim c -r --path:../nim-ml-core/src tests/test_sandbox.nim"
 
